@@ -1,0 +1,17 @@
+[
+ {"q": "Who is defined as the Licensor?", "answerable": true, "expect": ["copyright owner"]},
+ {"q": "Does the license grant a patent license to users?", "answerable": true, "expect": ["patent"]},
+ {"q": "What happens to patent licenses if someone sues claiming the Work infringes a patent?", "answerable": true, "expect": ["terminate"]},
+ {"q": "Can I use the Licensor's trademarks?", "answerable": true, "expect": ["trademark"]},
+ {"q": "Does the Work come with a warranty?", "answerable": true, "expect": ["warrant"]},
+ {"q": "What must I include when redistributing the Work?", "answerable": true, "expect": ["license"]},
+ {"q": "Is a contributor liable for damages?", "answerable": true, "expect": ["liab"]},
+ {"q": "What is a Contribution?", "answerable": true, "expect": ["submit"]},
+ {"q": "Can I charge a fee for support when redistributing?", "answerable": true, "expect": ["fee"]},
+ {"q": "What does Derivative Works mean?", "answerable": true, "expect": ["based on"]},
+ {"q": "What is the CEO salary?", "answerable": false},
+ {"q": "What is the price of this license?", "answerable": false},
+ {"q": "Which country's courts have jurisdiction over disputes?", "answerable": false},
+ {"q": "How many employees does the Apache Foundation have?", "answerable": false},
+ {"q": "What is the refund policy?", "answerable": false}
+]
